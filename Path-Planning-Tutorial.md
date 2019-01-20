@@ -3,10 +3,9 @@ The following page is a tutorial on how to use Path Planning found in the 1746 c
 
 ## Generating Paths 
 
-OttoPathCreator.java deals with the generation of paths with functions such as getConfigArcs():
+To generate paths, either access OttoPathCreator.java or create a class extending AbstractOttoPathCreator and add arcs in the same format as getConfigArcs():
 
-`
-private List<OttoPath> getConfigArcs() {
+    private List<OttoPath> getConfigArcs() {
         OttoPath distanceScaling = new OttoPath(config, "DistanceScaling");
         distanceScaling.addWaypoint(new Waypoint(2, 13.5, 0, 0, 0));
         distanceScaling.addWaypointRelative(3, 0, 0, 0, 3);
@@ -22,5 +21,6 @@ private List<OttoPath> getConfigArcs() {
 
         return asList(distanceScaling, turnScaling, speedScaling);
     }
-`
+
+
 
