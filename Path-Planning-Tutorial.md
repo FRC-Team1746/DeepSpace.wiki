@@ -3,9 +3,54 @@ The following page is a tutorial on how to use Path Planning found in the 1746 c
 
 ## Generating Paths 
 
-To generate paths, either access OttoPathCreator.java or create a class extending AbstractOttoPathCreator and add arcs in the same format as getConfigArcs():
+To generate paths, either access OttoPathCreator.java or in your codebase create the following class:
+```java
+package frc.auton;
 
-> private List<OttoPath> getConfigArcs() {
+import static java.util.Arrays.asList;
+
+import java.util.List;
+import java.util.ArrayList;
+
+import frc.auton.team254.lib.trajectory.WaypointSequence.Waypoint;
+import frc.auton.trajectory.AbstractOttoPathCreator;
+import frc.auton.trajectory.OttoPath;
+import frc.auton.trajectory.SrxTranslatorConfig;
+
+public class OttoPathCreator extends AbstractOttoPathCreator {
+    private SrxTranslatorConfig config = new SrxTranslatorConfig();
+
+    public OttoPathCreator() {
+        config.max_acc = 1; // Acceleration In FPS
+        config.max_vel = 6; // In FPS
+        config.wheelDiaInch = 6;
+        config.scaleFactor = 1.0;
+        config.encoderTicksPerRev = 4096;
+        config.robotLength = 34;
+        config.robotWidth = 34;
+        config.highGear = false;
+    }
+
+    public static void main(String[] args) {
+        new OttoPathCreator().generatePaths();
+    }
+  
+    @Override
+    protected List<OttoPath> getArcs() {
+        List<OttoPath> paths = new ArrayList<OttoPath>();
+        paths.addAll(getConfigArcs());
+        return paths;
+    }   
+
+    /**
+     * Configuation Arcs relating to Distance, Turning, and Speed
+     * DistanceScaling- Robot will run 3 feet, adjust scaling to get exact distance
+     * TurnScaling- Robot will run 3 feet, then turn and go 3 feet to the left, adjusting heading loop to get exact angle
+     * SpeedScaling- Robot will run 3 feet and 3 feet to the left at 3 FPS. Run another 3 feet forward and 3 feet to the left.
+     * End 6 feet away from starting position facing opposite direction  
+     * @return List of Configuration Arcs
+     */
+    private List<OttoPath> getConfigArcs() {
         OttoPath distanceScaling = new OttoPath(config, "DistanceScaling");
         distanceScaling.addWaypoint(new Waypoint(2, 13.5, 0, 0, 0));
         distanceScaling.addWaypointRelative(3, 0, 0, 0, 3);
@@ -21,6 +66,6 @@ To generate paths, either access OttoPathCreator.java or create a class extendin
 
         return asList(distanceScaling, turnScaling, speedScaling);
     }
-
-
+}
+```
 
