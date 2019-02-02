@@ -15,6 +15,8 @@ Welcome to the DeepSpace wiki.
 ### API/Java Docs
 [CTRE Java API](http://www.ctr-electronics.com/downloads/api/java/html/index.html)
 
+[WPI Java API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
+
 ### Software Examples
 [CTRE Software Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
 
