@@ -21,6 +21,8 @@ Welcome to the DeepSpace wiki.
 
 [WPI Java API](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
+[JeVois API](http://jevois.org/basedoc/index.html)
+
 ### Software Examples
 [CTRE Software Examples](https://github.com/CrossTheRoadElec/Phoenix-Examples-Languages/tree/master/Java)
 
