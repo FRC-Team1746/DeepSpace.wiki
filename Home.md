@@ -7,7 +7,7 @@ Welcome to the DeepSpace wiki.
 
 [Power Distribution Panel Bring Up](http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/599692-power-distribution-panel)
 
-[Pneumatics Control Module Bring Up] (http://wpilib.screenstepslive.com/s/currentCS/m/java/l/219351-pneumatics-control-module)
+[Pneumatics Control Module Bring Up](http://wpilib.screenstepslive.com/s/currentCS/m/java/l/219351-pneumatics-control-module)
 
 
 
