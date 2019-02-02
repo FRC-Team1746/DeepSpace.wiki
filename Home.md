@@ -2,9 +2,12 @@ Welcome to the DeepSpace wiki.
 
 ### Hardware Bring Up
 [Talon SRX Hardware Bring Up](https://phoenix-documentation.readthedocs.io/en/latest/ch13_MC.html)
+
 [Talon SRX Sensor Bring Up](https://phoenix-documentation.readthedocs.io/en/latest/ch14_MCSensor.html)
+
 [Power Distribution Panel Bring Up](http://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/599692-power-distribution-panel)
-[Pneumatics Control Module Bring Up] (http://wpilib.screenstepslive.com/s/currentCS/m/java/l/219351-pneumatics-control-module]
+
+[Pneumatics Control Module Bring Up] (http://wpilib.screenstepslive.com/s/currentCS/m/java/l/219351-pneumatics-control-module)
 
 
 
@@ -17,5 +20,7 @@ Welcome to the DeepSpace wiki.
 
 ### Useful Primers
 [Talon SRX Motion Controller Closed Loop Primer](https://phoenix-documentation.readthedocs.io/en/latest/ch16_ClosedLoop.html)
+
 [Legacy - Talon SRX Motion Profile Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/blob/master/Legacy/Talon%20SRX%20Motion%20Profile%20Reference%20Manual.pdf)
+
 [Legacy - Talon SRX and Victor SPX Software Reference Manual](https://github.com/CrossTheRoadElec/Phoenix-Documentation/blob/master/Legacy/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual.pdf)
