@@ -1,6 +1,8 @@
 Welcome to the DeepSpace wiki.
 
 ### Hardware Bring Up
+[Encoder Hardware Bring Up (TRD-MX1000AD)](https://cdn.automationdirect.com/static/specs/encoderld.pdf)
+
 [Talon SRX Hardware Bring Up](https://phoenix-documentation.readthedocs.io/en/latest/ch13_MC.html)
 
 [Talon SRX Sensor Bring Up](https://phoenix-documentation.readthedocs.io/en/latest/ch14_MCSensor.html)
