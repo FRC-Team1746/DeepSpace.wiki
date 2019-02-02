@@ -1,6 +1,8 @@
 Welcome to the DeepSpace wiki.
 
 ### Hardware Bring Up
+[CTRE Pigeon IMU User's Guide](http://www.ctr-electronics.com/downloads/pdf/Pigeon%20IMU%20User's%20Guide.pdf)
+
 [Encoder Hardware Bring Up (TRD-MX1000AD)](https://cdn.automationdirect.com/static/specs/encoderld.pdf)
 
 [Talon SRX Hardware Bring Up](https://phoenix-documentation.readthedocs.io/en/latest/ch13_MC.html)
